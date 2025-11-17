@@ -1,0 +1,26 @@
+# Arquivos de dados sensíveis - NÃO ENVIAR
+*.xlsx
+*.xls
+*.csv
+
+# Arquivos de saída
+*.pdf
+*.html
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
